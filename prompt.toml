@@ -1,0 +1,16 @@
+# Prompt settings loaded by prompt.sh.
+[prompt]
+symbol = "$"
+separator = " "
+show_git = true
+show_exit = true
+max_branch_len = 32
+fail_color = "31"
+git_color = "36"
+
+[git]
+prefix = "git:"
+dirty_mark = "*"
+
+[exit]
+prefix = "exit:"
